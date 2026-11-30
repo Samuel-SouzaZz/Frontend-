@@ -351,12 +351,13 @@ small {
   inset: 0 auto 0 0;
   width: 250px;
   border-right: 1px solid var(--stroke);
-  padding: 30px 18px 0;
+  padding: 30px 14px 0;
   display: flex;
   flex-direction: column;
   z-index: 30;
   overflow-y: auto;
   padding-top: 22px;
+  padding-bottom: 20px;
   background: linear-gradient(180deg, var(--surface) 0%, #f8fbff 100%);
   border-right-color: #deebf5;
   scrollbar-width: none;
@@ -414,36 +415,36 @@ small {
 }
 .brand-link {
   display: block;
-  margin: 0 0 32px;
-}
-.workspace-label {
-  font-weight: 700;
-  font-size: 11px;
-  text-transform: none;
-  letter-spacing: 0;
-  margin: 0 14px 12px;
-  color: #7891aa;
+  margin: 0 0 28px;
 }
 .main-navigation {
   display: flex;
+  flex: 1;
   flex-direction: column;
-  gap: 5px;
+  gap: 4px;
 }
 .nav-link {
   display: flex;
   align-items: center;
-  padding: 0 14px;
+  padding: 0 10px 0 12px;
   font-weight: 500;
   position: relative;
   font-size: 13px;
-  height: 45px;
-  gap: 13px;
+  height: 42px;
+  gap: 11px;
   color: #507290;
   border-radius: 10px;
   transition: background-color var(--motion-fast), color var(--motion-fast);
 }
 .nav-link svg {
+  flex-shrink: 0;
   stroke-width: 1.75;
+}
+.nav-link > span:not(.nav-count) {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .nav-link:hover {
   background: #f2f3f8;
@@ -465,6 +466,7 @@ small {
   background: var(--primary);
 }
 .nav-count {
+  flex-shrink: 0;
   margin-left: auto;
   border-radius: 5px;
   font-size: 10px;
@@ -1620,13 +1622,13 @@ tbody tr:hover {
 }
 @media (max-width: 1250px) {
   .sidebar {
-    width: 230px;
+    width: 244px;
     padding-left: 14px;
     padding-right: 14px;
   }
   .main-shell {
-    margin-left: 230px;
-    width: calc(100% - 230px);
+    margin-left: 244px;
+    width: calc(100% - 244px);
   }
   .login-visual {
     padding: 45px 40px;

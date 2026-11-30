@@ -1,7 +1,7 @@
 .app-shell .nav-link.active::before {
   left: 0;
-  top: 12px;
-  bottom: 12px;
+  top: 10px;
+  bottom: 10px;
 }
 .app-shell .topbar-right > .avatar {
   border: 1px solid #dce1ef;

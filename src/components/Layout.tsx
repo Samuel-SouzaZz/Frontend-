@@ -127,7 +127,6 @@ export default function Layout() {
         <Link to="/" className="brand-link" onClick={() => setOpen(false)}>
           <Brand compact />
         </Link>
-        <div className="workspace-label">Gestão</div>
         <nav className="main-navigation" aria-label="Menu principal">
           {navigation
             .filter((item) => item.to !== "/perfis" || admin)
@@ -144,7 +143,7 @@ export default function Layout() {
                   `nav-link ${isActive ? "active" : ""}`
                 }
               >
-                <Icon size={20} />
+                <Icon size={18} />
                 <span>{label}</span>
                 {to === "/campanhas" && (
                   <span className="nav-count" aria-hidden="true">
@@ -160,7 +159,7 @@ export default function Layout() {
             aria-controls="page-help"
             onClick={() => setHelp(!help)}
           >
-            <HelpCircle size={20} />
+            <HelpCircle size={18} />
             <span>Ajuda</span>
           </button>
           <button
@@ -168,7 +167,7 @@ export default function Layout() {
             className="nav-link nav-help nav-logout"
             onClick={logout}
           >
-            <LogOut size={20} />
+            <LogOut size={18} />
             <span>Sair</span>
           </button>
         </nav>
