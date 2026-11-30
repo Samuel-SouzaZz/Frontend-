@@ -26,6 +26,8 @@ import {
   initials,
   isAdministrador,
 } from "../models/selectors";
+import { toLocalDateString } from "../models/formatters";
+import { statusEfetivo } from "../models/periodo";
 import Brand from "./Brand";
 import PortalSearch from "./PortalSearch";
 import NotificationCenter from "./NotificationCenter";
@@ -147,7 +149,7 @@ export default function Layout() {
                 <span>{label}</span>
                 {to === "/campanhas" && (
                   <span className="nav-count" aria-hidden="true">
-                    {data.campanhas.filter((c) => c.status === "ATIVA").length}
+                    {data.campanhas.filter((c) => statusEfetivo(c, toLocalDateString()) === "ATIVA").length}
                   </span>
                 )}
               </NavLink>
