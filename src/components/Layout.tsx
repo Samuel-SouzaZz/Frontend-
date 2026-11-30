@@ -163,22 +163,15 @@ export default function Layout() {
             <HelpCircle size={20} />
             <span>Ajuda</span>
           </button>
+          <button
+            type="button"
+            className="nav-link nav-help nav-logout"
+            onClick={logout}
+          >
+            <LogOut size={20} />
+            <span>Sair</span>
+          </button>
         </nav>
-        <div className="sidebar-bottom">
-          <div className="sidebar-user">
-            <Link to="/meu-perfil" className="sidebar-profile-link" aria-label="Abrir meu perfil" aria-current={location.pathname === "/meu-perfil" ? "page" : undefined} onClick={() => { setOpen(false); setHelp(false); }}>
-              <span className="avatar" aria-hidden="true">{initials(user.nome)}</span>
-              <div><strong>{capitalizeFirstLetter(user.nome)}</strong><small>{admin ? "Administrador FCV" : "Operador FCV"}</small></div>
-            </Link>
-            <button
-              className="icon-button"
-              aria-label="Sair da conta"
-              onClick={logout}
-            >
-              <LogOut size={18} />
-            </button>
-          </div>
-        </div>
       </aside>
       {sidebarVisible && (
         <button

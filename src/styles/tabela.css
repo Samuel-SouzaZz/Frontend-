@@ -267,6 +267,24 @@ thead th {
   background: var(--surface-soft);
   color: var(--primary);
 }
+.app-shell .nav-logout {
+  margin-top: 8px;
+  position: relative;
+}
+.app-shell .nav-logout::after {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 14px;
+  right: 14px;
+  height: 1px;
+  background: #e3ebf4;
+}
+.app-shell .nav-link.nav-logout:hover,
+.app-shell .nav-link.nav-logout:focus-visible {
+  background: #fdf0f0;
+  color: #c2413b;
+}
 @media (min-width: 801px) and (max-width: 1250px) {
   .app-shell .sidebar-close {
     left: 216px;

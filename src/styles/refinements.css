@@ -3,7 +3,6 @@
   top: 12px;
   bottom: 12px;
 }
-.app-shell .sidebar-user .avatar,
 .app-shell .topbar-right > .avatar {
   border: 1px solid #dce1ef;
   background: var(--surface-soft);

@@ -359,6 +359,10 @@ small {
   padding-top: 22px;
   background: linear-gradient(180deg, var(--surface) 0%, #f8fbff 100%);
   border-right-color: #deebf5;
+  scrollbar-width: none;
+}
+.sidebar::-webkit-scrollbar {
+  display: none;
 }
 .brand {
   display: flex;
@@ -467,39 +471,6 @@ small {
   padding: 1px 6px;
   background: var(--surface-soft);
   color: var(--primary);
-}
-.sidebar-bottom {
-  margin-top: auto;
-  padding-top: 30px;
-}
-.sidebar-user {
-  display: flex;
-  gap: 9px;
-  align-items: center;
-  padding: 17px 3px 22px;
-  border-top: 1px solid var(--stroke);
-  border: 0;
-  padding-bottom: 24px;
-}
-.sidebar-user > div {
-  min-width: 0;
-  flex: 1;
-}
-.sidebar-user strong {
-  display: block;
-  font-size: 10.5px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-.sidebar-user small {
-  display: block;
-  font-size: 10px;
-  color: #98a7ba;
-  margin-top: 1px;
-}
-.sidebar-user .icon-button {
-  background: transparent;
 }
 .avatar {
   display: inline-flex;

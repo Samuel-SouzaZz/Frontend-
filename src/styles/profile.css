@@ -1,4 +1,4 @@
-.profile-link, .sidebar-profile-link {
+.profile-link {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -7,11 +7,9 @@
   padding: 6px;
   transition: background-color 160ms, color 160ms;
 }
-.profile-link:hover, .sidebar-profile-link:hover,
-.profile-link[aria-current="page"], .sidebar-profile-link[aria-current="page"] { background: #eaf3ff; }
+.profile-link:hover,
+.profile-link[aria-current="page"] { background: #eaf3ff; }
 .profile-link .topbar-identity { min-width: 0; }
-.sidebar-profile-link { min-width: 0; flex: 1; margin-left: -6px; }
-.sidebar-profile-link > div { min-width: 0; }
 .app-shell .profile-link .avatar { border: 1px solid #d9e9fb; background: #edf5ff; color: #1c5ca0; }
 .profile-layout { display: grid; grid-template-columns: minmax(240px, .7fr) minmax(0, 1.5fr); gap: 22px; align-items: start; }
 .profile-summary { padding: 30px 24px; display: flex; align-items: center; flex-direction: column; gap: 16px; text-align: center; }
