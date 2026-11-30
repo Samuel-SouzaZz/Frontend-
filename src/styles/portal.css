@@ -1558,14 +1558,6 @@ tbody tr:hover {
   font-weight: 600;
   box-shadow: none;
 }
-.login-security {
-  display: flex;
-  align-items: center;
-  color: #6c7e8f;
-  font-size: 12px;
-  margin-top: 22px;
-  gap: 9px;
-}
 .login-form-side > footer {
   font-size: 10px;
   color: #a3b2c5;

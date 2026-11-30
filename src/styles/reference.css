@@ -255,11 +255,6 @@ thead {
   color: #315574;
   border-color: #d5dee6;
 }
-.login-security svg {
-  width: 19px;
-  height: 19px;
-  color: #3e7996;
-}
 .login-visual img {
   display: block;
   position: absolute;
@@ -619,9 +614,6 @@ thead {
     font-size: 14px;
     margin-bottom: 20px;
   }
-  .login-security {
-    margin-top: 17px;
-  }
   .login-form-side {
     padding: 32px 22px;
   }
@@ -696,9 +688,6 @@ thead {
   }
   .login-submit {
     height: clamp(46px, 5.8svh, 52px);
-  }
-  .login-security {
-    margin-top: clamp(12px, 2.5svh, 22px);
   }
 }
 @media (min-width: 801px) and (max-width: 1050px) {

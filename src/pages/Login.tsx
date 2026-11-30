@@ -4,7 +4,6 @@ import {
   Eye,
   EyeOff,
   LockKeyhole,
-  ShieldCheck,
   UserRound,
 } from "lucide-react";
 import { useLoginVM } from "../viewmodels/useLoginVM";
@@ -67,32 +66,38 @@ export default function Login() {
                 <h1 id="login-title">Acesse sua conta</h1>
                 <p>Entre com seus dados para continuar.</p>
                 <form onSubmit={submit} aria-busy={busy}>
-                  <label className="login-field">
-                    <span className="sr-only">E-mail</span>
+                  <div className="login-field">
+                    <label className="login-label" htmlFor="login-email">
+                      E-mail
+                    </label>
                     <div className="login-input">
-                      <UserRound size={24} />
+                      <UserRound size={24} aria-hidden="true" />
                       <input
+                        id="login-email"
                         type="email"
                         required
                         autoComplete="username"
                         value={email}
                         onChange={(event) => setEmail(event.target.value)}
-                        placeholder="Usuário (e-mail)"
+                        placeholder="Digite seu e-mail"
                         disabled={busy}
                       />
                     </div>
-                  </label>
-                  <label className="login-field">
-                    <span className="sr-only">Senha</span>
+                  </div>
+                  <div className="login-field">
+                    <label className="login-label" htmlFor="login-senha">
+                      Senha
+                    </label>
                     <div className="login-input">
-                      <LockKeyhole size={24} />
+                      <LockKeyhole size={24} aria-hidden="true" />
                       <input
+                        id="login-senha"
                         type={visible ? "text" : "password"}
                         required
                         autoComplete="current-password"
                         value={senha}
                         onChange={(event) => setSenha(event.target.value)}
-                        placeholder="Senha"
+                        placeholder="Digite sua senha"
                         disabled={busy}
                       />
                       <button
@@ -104,7 +109,14 @@ export default function Login() {
                         {visible ? <EyeOff size={23} /> : <Eye size={23} />}
                       </button>
                     </div>
-                  </label>
+                    <button
+                      className="login-forgot"
+                      type="button"
+                      onClick={beginRecovery}
+                    >
+                      Esqueci minha senha
+                    </button>
+                  </div>
                   {error && (
                     <p className="form-error" role="alert">
                       {error}
@@ -119,21 +131,13 @@ export default function Login() {
                     <ArrowRight size={23} />
                   </button>
                 </form>
-                <button
-                  className="login-forgot"
-                  type="button"
-                  onClick={beginRecovery}
-                >
-                  Esqueci minha senha
-                </button>
               </>
             )}
-            <div className="login-security">
-              <ShieldCheck size={29} />
-              <span>Ambiente seguro</span>
-            </div>
           </div>
         </div>
+        <footer className="login-footer">
+          © {new Date().getFullYear()} Fundação Cristiano Varella
+        </footer>
       </section>
     </main>
   );

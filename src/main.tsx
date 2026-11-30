@@ -14,6 +14,7 @@ import "./styles/seletor-data.css";
 import "./styles/tabela.css";
 import "./styles/detail.css";
 import "./styles/dash-hero.css";
+import "./styles/login.css";
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <App />
