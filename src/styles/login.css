@@ -1,6 +1,45 @@
 /* Tela de login: cartão central sobre fundo suave */
 .login-page .login-form-side {
   position: relative;
+  background:
+    radial-gradient(circle at 85% 10%, #e9f1fc 0%, transparent 45%),
+    radial-gradient(circle at 10% 95%, #eef2fa 0%, transparent 40%),
+    #f6f8fc;
+}
+.login-page .login-panel {
+  width: min(100%, 430px);
+  padding: 40px;
+  background: var(--surface);
+  border: 1px solid #e4eaf3;
+  border-radius: 20px;
+  box-shadow:
+    0 1px 2px #17395f0d,
+    0 24px 48px -24px #17395f2e;
+}
+.login-page .login-panel > .brand {
+  width: min(100%, 300px);
+  margin: 0 auto 30px;
+}
+.login-page .login-form-content h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+  letter-spacing: -.5px;
+  color: var(--primary);
+  text-align: center;
+}
+.login-page .login-form-content > p,
+.login-page .login-recovery > p {
+  margin: 0 0 26px;
+  font-size: 14px;
+  color: #6f7f95;
+  text-align: center;
+}
+.login-page .login-recovery h1 {
+  text-align: center;
+}
+.login-page .login-form-content form {
+  gap: 18px;
+  background: transparent;
 }
 .login-page .login-field {
   display: flex;
@@ -18,6 +57,42 @@
   padding: 2px 0;
   font-size: 12.5px;
 }
+.login-page .login-input {
+  min-height: 50px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border-color: #dde4ee;
+  background: #f9fbfd;
+  transition: border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+.login-page .login-input:hover {
+  border-color: #c7d3e3;
+}
+.login-page .login-input:focus-within {
+  outline: none;
+  background: var(--surface);
+  border-color: var(--focus);
+  box-shadow: 0 0 0 4px #4c8bd41f;
+}
+.login-page .login-input input {
+  min-height: 48px;
+  font-size: 15px;
+  color: var(--navy);
+}
+.login-page .login-input input:-webkit-autofill,
+.login-page .login-input input:autofill {
+  -webkit-box-shadow: 0 0 0 1000px #f9fbfd inset;
+}
+.login-page .login-input > svg {
+  width: 18px;
+  height: 18px;
+  color: #8a9ab0;
+}
+.login-page .login-input .icon-button {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+}
 .login-page .login-footer {
   position: absolute;
   bottom: 18px;
@@ -26,4 +101,23 @@
   text-align: center;
   font-size: 11.5px;
   color: #9aa8ba;
+}
+.login-page .login-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 80%, #17395f14 100%);
+}
+
+@media (max-width: 800px) {
+  .login-page .login-form-side {
+    background: var(--surface);
+    padding-bottom: 60px;
+  }
+  .login-page .login-panel {
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+  }
 }
