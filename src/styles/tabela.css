@@ -290,7 +290,7 @@ thead th {
 }
 @media (min-width: 801px) and (max-width: 1250px) {
   .app-shell .sidebar-close {
-    left: 230px;
+    left: 236px;
   }
 }
 @media (min-width: 1600px) {

@@ -470,7 +470,7 @@ small {
   margin-left: auto;
   border-radius: 5px;
   font-size: 10px;
-  padding: 1px 6px;
+  padding: 1px 5px;
   background: var(--surface-soft);
   color: var(--primary);
 }
@@ -1622,13 +1622,13 @@ tbody tr:hover {
 }
 @media (max-width: 1250px) {
   .sidebar {
-    width: 244px;
+    width: 250px;
     padding-left: 14px;
     padding-right: 14px;
   }
   .main-shell {
-    margin-left: 244px;
-    width: calc(100% - 244px);
+    margin-left: 250px;
+    width: calc(100% - 250px);
   }
   .login-visual {
     padding: 45px 40px;
